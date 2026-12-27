@@ -1,3 +1,10 @@
 {
-  
+  "usertest1": {
+    "username": "admin123",
+    "password": "admin123"
+  },
+  "usertest2": {
+    "username": "admin123",
+    "password": "admin123"
+  }
 }
